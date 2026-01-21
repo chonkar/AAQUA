@@ -1,0 +1,361 @@
+{
+  "error": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m",
+  "file": "C:\\Users\\kavita.chonkar\\.config\\claude\\tests\\login.spec.ts",
+  "line": 3,
+  "testTitle": "login test",
+  "url": "https://sauce-demo.myshopify.com/account/login",
+  "snapshot": [
+    {
+      "tag": "INPUT",
+      "id": "",
+      "class": "",
+      "text": "type",
+      "visible": false,
+      "testid": ""
+    },
+    {
+      "tag": "INPUT",
+      "id": "search-submit",
+      "class": "icon ",
+      "text": "",
+      "visible": true,
+      "testid": ""
+    },
+    {
+      "tag": "INPUT",
+      "id": "search-field",
+      "class": "search",
+      "text": "Search",
+      "visible": true,
+      "testid": ""
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "class": "",
+      "text": "Search",
+      "visible": true,
+      "testid": ""
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "class": "",
+      "text": "About Us",
+      "visible": true,
+      "testid": ""
+    },
+    {
+      "tag": "A",
+      "id": "customer_login_link",
+      "class": "",
+      "text": "Log In",
+      "visible": true,
+      "testid": ""
+    },
+    {
+      "tag": "A",
+      "id": "customer_register_link",
+      "class": "",
+      "text": "Sign up",
+      "visible": true,
+      "testid": ""
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "class": "toggle-drawer cart desktop ",
+      "text": "My Cart (0)",
+      "visible": true,
+      "testid": ""
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "class": "cart mobile  cart-target",
+      "text": "My Cart (0)",
+      "visible": false,
+      "testid": ""
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "class": "checkout",
+      "text": "Check Out",
+      "visible": true,
+      "testid": ""
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "class": "",
+      "text": "",
+      "visible": true,
+      "testid": ""
+    },
+    {
+      "tag": "A",
+      "id": "toggle-menu",
+      "class": "mobile",
+      "text": "Menu",
+      "visible": false,
+      "testid": ""
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "class": "",
+      "text": "Home",
+      "visible": true,
+      "testid": ""
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "class": "",
+      "text": "Catalog",
+      "visible": true,
+      "testid": ""
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "class": "",
+      "text": "Blog",
+      "visible": true,
+      "testid": ""
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "class": "",
+      "text": "About Us",
+      "visible": true,
+      "testid": ""
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "class": "",
+      "text": "Wish list",
+      "visible": true,
+      "testid": ""
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "class": "",
+      "text": "Refer a friend",
+      "visible": true,
+      "testid": ""
+    },
+    {
+      "tag": "A",
+      "id": "customer_login_link",
+      "class": "",
+      "text": "Login",
+      "visible": false,
+      "testid": ""
+    },
+    {
+      "tag": "A",
+      "id": "customer_register_link",
+      "class": "",
+      "text": "Create account",
+      "visible": false,
+      "testid": ""
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "class": "facebook ",
+      "text": "",
+      "visible": true,
+      "testid": ""
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "class": "twitter ",
+      "text": "",
+      "visible": true,
+      "testid": ""
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "class": "instagram ",
+      "text": "",
+      "visible": true,
+      "testid": ""
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "class": "pinterest ",
+      "text": "",
+      "visible": true,
+      "testid": ""
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "class": "rss ",
+      "text": "",
+      "visible": true,
+      "testid": ""
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "class": "",
+      "text": "Home",
+      "visible": true,
+      "testid": ""
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "class": "active",
+      "text": "Login",
+      "visible": true,
+      "testid": ""
+    },
+    {
+      "tag": "INPUT",
+      "id": "",
+      "class": "",
+      "text": "form_type",
+      "visible": false,
+      "testid": ""
+    },
+    {
+      "tag": "INPUT",
+      "id": "",
+      "class": "",
+      "text": "utf8",
+      "visible": false,
+      "testid": ""
+    },
+    {
+      "tag": "INPUT",
+      "id": "customer_email",
+      "class": "long",
+      "text": "customer[email]",
+      "visible": true,
+      "testid": ""
+    },
+    {
+      "tag": "INPUT",
+      "id": "customer_password",
+      "class": "long password",
+      "text": "customer[password]",
+      "visible": true,
+      "testid": ""
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "class": "",
+      "text": "Forgot your password?",
+      "visible": true,
+      "testid": ""
+    },
+    {
+      "tag": "INPUT",
+      "id": "",
+      "class": "button",
+      "text": "Sign In",
+      "visible": true,
+      "testid": ""
+    },
+    {
+      "tag": "INPUT",
+      "id": "",
+      "class": "",
+      "text": "form_type",
+      "visible": false,
+      "testid": ""
+    },
+    {
+      "tag": "INPUT",
+      "id": "",
+      "class": "",
+      "text": "utf8",
+      "visible": false,
+      "testid": ""
+    },
+    {
+      "tag": "INPUT",
+      "id": "recover-email",
+      "class": "long",
+      "text": "email",
+      "visible": false,
+      "testid": ""
+    },
+    {
+      "tag": "INPUT",
+      "id": "",
+      "class": "button",
+      "text": "Submit",
+      "visible": false,
+      "testid": ""
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "class": "",
+      "text": "Cancel",
+      "visible": false,
+      "testid": ""
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "class": "",
+      "text": "Search",
+      "visible": true,
+      "testid": ""
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "class": "",
+      "text": "About Us",
+      "visible": true,
+      "testid": ""
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "class": "",
+      "text": "Sauce",
+      "visible": true,
+      "testid": ""
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "class": "",
+      "text": "Shopping Cart by Shopify",
+      "visible": true,
+      "testid": ""
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "class": "",
+      "text": "Search",
+      "visible": true,
+      "testid": ""
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "class": "",
+      "text": "About Us",
+      "visible": true,
+      "testid": ""
+    }
+  ]
+}
